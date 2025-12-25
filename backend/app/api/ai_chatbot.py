@@ -4,7 +4,7 @@ import requests
 
 router = APIRouter()
 
-GROQ_API_KEY = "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"  # Replace with your actual key
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")  # Use environment variable
 
 class ChatMessage(BaseModel):
     message: str
